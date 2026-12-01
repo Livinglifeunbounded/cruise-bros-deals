@@ -1,0 +1,258 @@
+<!--
+  Living Life Unbounded - Featured Cruise Specials Widget
+  Paste this entire snippet into an "Embed Code" element in Hostinger Website Builder.
+  Update DEALS_JSON_URL below with your GitHub Pages URL before publishing.
+-->
+<div id="llu-cruise-deals">
+  <div class="llu-deals-grid" id="llu-deals-grid">
+    <p class="llu-status">Loading latest cruise specials...</p>
+  </div>
+  <p class="llu-disclaimer">
+    *Prices are per person, subject to availability and change. Click any special to view full details on our
+    <a href="http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/" target="_blank" rel="noopener noreferrer">Cruise Brothers portal</a>.
+  </p>
+</div>
+
+<style>
+  #llu-cruise-deals {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8px 4px;
+    box-sizing: border-box;
+    color: #1e293b;
+  }
+
+  #llu-cruise-deals *,
+  #llu-cruise-deals *::before,
+  #llu-cruise-deals *::after {
+    box-sizing: border-box;
+  }
+
+  #llu-cruise-deals .llu-deals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  #llu-cruise-deals .llu-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  #llu-cruise-deals .llu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+  }
+
+  #llu-cruise-deals .llu-card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    background: #f1f5f9;
+  }
+
+  #llu-cruise-deals .llu-card-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+  }
+
+  #llu-cruise-deals .llu-price-box {
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 8px;
+  }
+
+  #llu-cruise-deals .llu-price-label {
+    margin: 0;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+  }
+
+  #llu-cruise-deals .llu-price-value {
+    margin: 2px 0 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f4c81;
+  }
+
+  #llu-cruise-deals .llu-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #0f172a;
+  }
+
+  #llu-cruise-deals .llu-meta {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 13.5px;
+    color: #475569;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  #llu-cruise-deals .llu-cta {
+    margin-top: auto;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    background: #0f4c81;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+  }
+
+  #llu-cruise-deals .llu-cta:hover {
+    background: #0b3a63;
+  }
+
+  #llu-cruise-deals .llu-status {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 24px;
+    color: #475569;
+  }
+
+  #llu-cruise-deals .llu-disclaimer {
+    margin: 14px 0 0;
+    font-size: 12px;
+    color: #64748b;
+    text-align: center;
+  }
+
+  #llu-cruise-deals .llu-disclaimer a {
+    color: #0f4c81;
+  }
+</style>
+
+<script>
+  (function () {
+    // Replace with your published GitHub Pages URL:
+    var DEALS_JSON_URL = "https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/data/deals.json";
+    var FALLBACK_PORTAL_URL = "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/";
+    var grid = document.getElementById("llu-deals-grid");
+
+    function createMetaItem(label, value) {
+      if (!value) return null;
+      var li = document.createElement("li");
+      var strong = document.createElement("strong");
+      strong.textContent = label + ": ";
+      li.appendChild(strong);
+      li.appendChild(document.createTextNode(value));
+      return li;
+    }
+
+    function renderFallback(message) {
+      grid.innerHTML = "";
+      var p = document.createElement("p");
+      p.className = "llu-status";
+      p.appendChild(document.createTextNode(message + " "));
+      var a = document.createElement("a");
+      a.href = FALLBACK_PORTAL_URL;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = "Browse all Cruise Brothers Picks here.";
+      p.appendChild(a);
+      grid.appendChild(p);
+    }
+
+    function renderDeals(deals) {
+      if (!Array.isArray(deals) || deals.length === 0) {
+        renderFallback("Specials are currently being updated.");
+        return;
+      }
+
+      grid.innerHTML = "";
+      deals.forEach(function (deal) {
+        var card = document.createElement("article");
+        card.className = "llu-card";
+
+        if (deal.image_url) {
+          var img = document.createElement("img");
+          img.className = "llu-card-img";
+          img.src = deal.image_url;
+          img.alt = deal.title || "Cruise Special";
+          img.loading = "lazy";
+          card.appendChild(img);
+        }
+
+        var body = document.createElement("div");
+        body.className = "llu-card-body";
+
+        var priceBox = document.createElement("div");
+        priceBox.className = "llu-price-box";
+
+        var priceLabel = document.createElement("p");
+        priceLabel.className = "llu-price-label";
+        priceLabel.textContent = deal.price_label || "Starting from*";
+        priceBox.appendChild(priceLabel);
+
+        var priceVal = document.createElement("p");
+        priceVal.className = "llu-price-value";
+        priceVal.textContent = deal.price_text || "";
+        priceBox.appendChild(priceVal);
+        body.appendChild(priceBox);
+
+        var title = document.createElement("h3");
+        title.className = "llu-title";
+        title.textContent = deal.title || "Featured Cruise Special";
+        body.appendChild(title);
+
+        var meta = document.createElement("ul");
+        meta.className = "llu-meta";
+        [
+          createMetaItem("Ship", deal.ship),
+          createMetaItem("Destination", deal.destination),
+          createMetaItem("Duration", deal.duration)
+        ].forEach(function (item) {
+          if (item) meta.appendChild(item);
+        });
+        if (meta.children.length > 0) {
+          body.appendChild(meta);
+        }
+
+        var cta = document.createElement("a");
+        cta.className = "llu-cta";
+        cta.href = deal.url || FALLBACK_PORTAL_URL;
+        cta.target = "_blank";
+        cta.rel = "noopener noreferrer";
+        cta.textContent = "View Deal & Book";
+        body.appendChild(cta);
+
+        card.appendChild(body);
+        grid.appendChild(card);
+      });
+    }
+
+    fetch(DEALS_JSON_URL, { cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        renderDeals(data && data.deals ? data.deals : []);
+      })
+      .catch(function () {
+        renderFallback("Unable to load live specials right now.");
+      });
+  })();
+</script>
