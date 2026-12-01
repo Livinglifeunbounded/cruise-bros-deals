@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T21:56:16Z",
+  "updated_at": "2026-12-01T22:50:29Z",
   "source_url": "https://www.cruisebrothers.com/cb/brothers_picks/",
   "portal_url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/",
   "sort": "price_asc",
-  "count": 5,
+  "count": 8,
   "deals": [
     {
       "title": "Winter Savings from Port Canaveral",
@@ -63,6 +63,42 @@
       "duration": "10 Nights",
       "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/PCL-Alaska-Nov25-300x250.png",
       "detail_path": "/cb/brothers_pick/11/",
+      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
+    },
+    {
+      "title": "Four Islands - Five Ports",
+      "price_label": "Starting from*",
+      "price_text": "$1,999 per person",
+      "price_numeric": 1999.0,
+      "ship": "Brilliant Lady",
+      "destination": "Hawaii",
+      "duration": "18 Nights",
+      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/VIRGIN-Hawaii-Nov26-300x250.png",
+      "detail_path": "/cb/brothers_pick/18/",
+      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
+    },
+    {
+      "title": "Experience 4 islands in 7 days",
+      "price_label": "Starting from*",
+      "price_text": "$2,899 per person",
+      "price_numeric": 2899.0,
+      "ship": "Pride Of America",
+      "destination": "Hawaii",
+      "duration": "7 Nights",
+      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/NCL-Hawaii-Nov24-300x250.png",
+      "detail_path": "/cb/brothers_pick/3/",
+      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
+    },
+    {
+      "title": "Rhine River Getaway Castles and Cathedrals",
+      "price_label": "Starting from*",
+      "price_text": "$3,349 person",
+      "price_numeric": 3349.0,
+      "ship": "Viking Hlin",
+      "destination": "Europe",
+      "duration": "7 Nights",
+      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/VIK-Generic-1-Mar25-300x250_7zu1YQi.png",
+      "detail_path": "/cb/brothers_pick/12/",
       "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
     }
   ]
