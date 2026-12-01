@@ -19,7 +19,7 @@ from typing import Any
 DEFAULT_SOURCE_URL = "https://www.cruisebrothers.com/cb/brothers_picks/"
 DEFAULT_PORTAL_URL = "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
 BASE_MEDIA_URL = "https://www.cruisebrothers.com"
-DEFAULT_MAX_DEALS = 5
+DEFAULT_MAX_DEALS = 8
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
