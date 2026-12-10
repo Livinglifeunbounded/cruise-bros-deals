@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:50:29Z",
+  "updated_at": "2026-12-10T18:21:42Z",
   "source_url": "https://www.cruisebrothers.com/cb/brothers_picks/",
   "portal_url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/",
   "sort": "price_asc",
@@ -66,18 +66,6 @@
       "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
     },
     {
-      "title": "Four Islands - Five Ports",
-      "price_label": "Starting from*",
-      "price_text": "$1,999 per person",
-      "price_numeric": 1999.0,
-      "ship": "Brilliant Lady",
-      "destination": "Hawaii",
-      "duration": "18 Nights",
-      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/VIRGIN-Hawaii-Nov26-300x250.png",
-      "detail_path": "/cb/brothers_pick/18/",
-      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
-    },
-    {
       "title": "Experience 4 islands in 7 days",
       "price_label": "Starting from*",
       "price_text": "$2,899 per person",
@@ -99,6 +87,18 @@
       "duration": "7 Nights",
       "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/VIK-Generic-1-Mar25-300x250_7zu1YQi.png",
       "detail_path": "/cb/brothers_pick/12/",
+      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
+    },
+    {
+      "title": "Celebration of Music on the Danube with Guest Conductors",
+      "price_label": "Starting from*",
+      "price_text": "$3,829 per person",
+      "price_numeric": 3829.0,
+      "ship": "AmaSonata",
+      "destination": "Europe",
+      "duration": "7 Nights",
+      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/AMA-Music_2027_-Aug25-300x250.png",
+      "detail_path": "/cb/brothers_pick/16/",
       "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
     }
   ]
