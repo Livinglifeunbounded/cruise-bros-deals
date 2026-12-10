@@ -1,0 +1,38 @@
+name: Sync Cruise Brothers Picks
+
+on:
+  schedule:
+    # Runs daily at 11:00 UTC (6:00 AM EST / 7:00 AM EDT)
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-deals:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and sort lowest-priced deals
+        run: python scraper/fetch_picks.py
+
+      - name: Commit updated deals.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/deals.json
+          if git diff --staged --quiet; then
+            echo "No deal changes detected."
+          else
+            git commit -m "chore: update Cruise Brothers Picks deals"
+            git push
+          fi
