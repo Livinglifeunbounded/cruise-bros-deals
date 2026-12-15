@@ -1,22 +1,10 @@
 {
-  "updated_at": "2026-12-14T12:36:52Z",
+  "updated_at": "2026-12-15T12:25:01Z",
   "source_url": "https://www.cruisebrothers.com/cb/brothers_picks/",
   "portal_url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/",
   "sort": "price_asc",
-  "count": 8,
+  "count": 7,
   "deals": [
-    {
-      "title": "Winter Savings from Port Canaveral",
-      "price_label": "Starting from*",
-      "price_text": "$447 per person",
-      "price_numeric": 447.0,
-      "ship": "MSC Seashore",
-      "destination": "Bahamas",
-      "duration": "4 Nights",
-      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/MSC-Seashore-May26-300x250.png",
-      "detail_path": "/cb/brothers_pick/17/",
-      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
-    },
     {
       "title": "Family Fun from Los Angeles",
       "price_label": "Starting from*",
@@ -66,18 +54,6 @@
       "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
     },
     {
-      "title": "Rhine River Getaway Castles and Cathedrals",
-      "price_label": "Starting from*",
-      "price_text": "$3,349 person",
-      "price_numeric": 3349.0,
-      "ship": "Viking Hlin",
-      "destination": "Europe",
-      "duration": "7 Nights",
-      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/VIK-Generic-1-Mar25-300x250_7zu1YQi.png",
-      "detail_path": "/cb/brothers_pick/12/",
-      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
-    },
-    {
       "title": "Celebration of Music on the Danube with Guest Conductors",
       "price_label": "Starting from*",
       "price_text": "$3,829 per person",
@@ -99,6 +75,18 @@
       "duration": "17 Nights",
       "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/CEL_EG_Sydney_Arrival_300x250.png",
       "detail_path": "/cb/brothers_pick/9/",
+      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
+    },
+    {
+      "title": "Once in a lifetime bucket list adventure",
+      "price_label": "Starting from*",
+      "price_text": "$9,439 per person",
+      "price_numeric": 9439.0,
+      "ship": "Celebrity Flora",
+      "destination": "Galapagos",
+      "duration": "7 Nights",
+      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/CEL-Galapagos-Mar25-300x250.png",
+      "detail_path": "/cb/brothers_pick/8/",
       "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
     }
   ]
