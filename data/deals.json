@@ -1,22 +1,10 @@
 {
-  "updated_at": "2026-12-15T12:25:01Z",
+  "updated_at": "2026-12-16T11:40:23Z",
   "source_url": "https://www.cruisebrothers.com/cb/brothers_picks/",
   "portal_url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/",
   "sort": "price_asc",
-  "count": 7,
+  "count": 6,
   "deals": [
-    {
-      "title": "Family Fun from Los Angeles",
-      "price_label": "Starting from*",
-      "price_text": "$660 per person",
-      "price_numeric": 660.0,
-      "ship": "Voyager of the Seas",
-      "destination": "Mexico",
-      "duration": "6 Nights",
-      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/RCC-Vacay_Newlogo-Oct24-300x250_1_1.png",
-      "detail_path": "/cb/brothers_pick/14/",
-      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
-    },
     {
       "title": "Save with Cruise Brothers - Plan Today",
       "price_label": "Starting from*",
