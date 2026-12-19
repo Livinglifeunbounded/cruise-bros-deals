@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T11:33:14Z",
+  "updated_at": "2026-12-19T11:26:33Z",
   "source_url": "https://www.cruisebrothers.com/cb/brothers_picks/",
   "portal_url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/",
   "sort": "price_asc",
-  "count": 6,
+  "count": 5,
   "deals": [
     {
       "title": "Save with Cruise Brothers - Plan Today",
@@ -39,18 +39,6 @@
       "duration": "7 Nights",
       "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/NCL-Hawaii-Nov24-300x250.png",
       "detail_path": "/cb/brothers_pick/3/",
-      "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
-    },
-    {
-      "title": "Celebration of Music on the Danube with Guest Conductors",
-      "price_label": "Starting from*",
-      "price_text": "$3,829 per person",
-      "price_numeric": 3829.0,
-      "ship": "AmaSonata",
-      "destination": "Europe",
-      "duration": "7 Nights",
-      "image_url": "https://www.cruisebrothers.com/media/brothers_pics_images/AMA-Music_2027_-Aug25-300x250.png",
-      "detail_path": "/cb/brothers_pick/16/",
       "url": "http://lifeunbounded.cruisebrothers.com/cb/brothers_picks/"
     },
     {
